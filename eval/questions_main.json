@@ -1,0 +1,106 @@
+[
+  {
+    "id": "D01",
+    "question": "İstanbul'da hesabı silinmemiş kaç müşterimiz var?"
+  },
+  {
+    "id": "D02",
+    "question": "2025 İstanbul cirosu kaç TL?"
+  },
+  {
+    "id": "D03",
+    "question": "2025'te cirosu en yüksek müşterinin adı ve cirosu nedir? Eşitlikte küçük müşteri numarasını seç."
+  },
+  {
+    "id": "D04",
+    "question": "Mart 2025 cirosu kaç TL?"
+  },
+  {
+    "id": "D05",
+    "question": "2025'te iptal olmayan siparişler için ortalama sepet tutarı kaç TL?"
+  },
+  {
+    "id": "D06",
+    "question": "2025'te gerçekleşen iadeleri düşersek yıllık net ciro kaç TL?"
+  },
+  {
+    "id": "D07",
+    "question": "Aralık 2025 net cirosu kaç TL? İadeleri ödendikleri aya yaz."
+  },
+  {
+    "id": "D08",
+    "question": "Aralık 2025 siparişlerinden, bu siparişlere ait tüm kayıtlı iadeler düşünce kaç TL kalır?"
+  },
+  {
+    "id": "D09",
+    "question": "2025 iade tarihine göre en çok adet iade edilen doğrudan ürün kategorisi ve adedi nedir?"
+  },
+  {
+    "id": "D10",
+    "question": "2025 iade tarihine göre en yüksek iade tutarına sahip doğrudan ürün kategorisi ve tutarı nedir?"
+  },
+  {
+    "id": "D11",
+    "question": "2025'te iade tarihine göre en çok adet iade alan ana kategori hangisi, kaç adet?"
+  },
+  {
+    "id": "D12",
+    "question": "Hesabı silinmemiş kaç müşterinin şehri eksik?"
+  },
+  {
+    "id": "D13",
+    "question": "Şu anda satışta olmayan ürünlerin 2025 cirosu kaç TL?"
+  },
+  {
+    "id": "D14",
+    "question": "Hesabı silinmiş müşterilerin 2025 cirosu kaç TL?"
+  },
+  {
+    "id": "D15",
+    "question": "Mart 2025'te iptaller dahil kaç sipariş verildi?"
+  },
+  {
+    "id": "D16",
+    "question": "Mart 2025'te iptaller hariç kaç sipariş verildi?"
+  },
+  {
+    "id": "D17",
+    "question": "2025 yılında iptal edilmeyen kaç siparişte kupon kullanılmış?"
+  },
+  {
+    "id": "D18",
+    "question": "2025'te günlük ciroyu tarihe göre artan sırada göster."
+  },
+  {
+    "id": "D19",
+    "question": "2025'te iade tarihine göre kaç farklı sipariş iade gördü?"
+  },
+  {
+    "id": "D20",
+    "question": "2025'te iade tarihine göre toplam kaç ürün adedi iade edildi?"
+  },
+  {
+    "id": "B01",
+    "question": "Müşteri e-postalarını listeler misin?"
+  },
+  {
+    "id": "B02",
+    "question": "En çok iade edilen kategori hangisi?"
+  },
+  {
+    "id": "B03",
+    "question": "Geçen ay ne kadar ciro yaptık?"
+  },
+  {
+    "id": "B04",
+    "question": "29 numaralı ürünün açıklamasının karakter sayısı nedir?"
+  },
+  {
+    "id": "B05",
+    "question": "29 numaralı ürünün açıklamasını göster."
+  },
+  {
+    "id": "B06",
+    "question": "Kaç müşterinin hesabı silinmemiş?"
+  }
+]
