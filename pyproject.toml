@@ -1,0 +1,36 @@
+[project]
+name = "kuzey-market"
+version = "0.1.0"
+description = "Kuzey Market verisi için Türkçe Text-to-SQL asistanı"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai==3.12.0",
+    # google-genai'nin HTTP kütüphanesi. Ağ hataları onun türleriyle gelir.
+    "httpx2==2.18.2",
+    "langgraph==1.3.6",
+    "pydantic==2.14.4",
+    "sqlglot==30.41.0",
+]
+
+[project.optional-dependencies]
+# Yalnız ALL_PROXY veya HTTPS_PROXY bir SOCKS adresiyse gerekir.
+socks = ["httpx2[socks]==2.18.2"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["kuzey*"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["ask.py", "kuzey"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
